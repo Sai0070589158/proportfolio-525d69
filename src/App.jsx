@@ -50,12 +50,12 @@ function HomePage() {
     <main className="page home">
       <section className="hero" id="hero">
         <h1>Hi, I’m Alex Doe</h1>
-        <p>Building modern digital experiences with passion.</p>
+        <p>hello</p>
         <a href="#contact" className="cta-btn">Get in Touch</a>
       </section>
       <section className="about-overview" id="about">
         <h2>About Me</h2>
-        <p>Passionate about turning ideas into reality with modern web technologies.</p>
+        <p>hello</p>
       </section>
       <section className="skills" id="skills">
         <h2>Skills</h2>
